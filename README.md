@@ -37,7 +37,7 @@ One payment, no subscription. Pro adds:
 
 No account and no cloud. History stays on your phone. The app only listens to Bluetooth broadcasts and never asks for your location.
 
-Works with Inkbird, Govee, ThermoPro, ThermoBeacon, Qingping, SensorPush and Shelly BLU (BTHome) sensors, and Xiaomi sensors running ATC or pvvx firmware. Encrypted Xiaomi sensors are not supported.
+Works with Inkbird, Govee, ThermoPro, ThermoBeacon, Qingping, SensorPush and Shelly BLU (BTHome) sensors, and Xiaomi sensors running ATC or pvvx firmware. Encrypted Xiaomi sensors are not supported. Is your sensor missing? Open "Sensor not listed?" in the app: it shows what your phone hears nearby and sends it to me by email, so I can add it.
 Not affiliated with Inkbird, Govee, ThermoPro, ThermoBeacon, Qingping, SensorPush, Shelly, BTHome or Xiaomi.
 
 ## Availability
